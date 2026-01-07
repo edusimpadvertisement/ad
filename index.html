@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUSIMP Private Limited | UDISE+ & e-Shikshakosh Experts</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#1e40af',
+                            dark: '#1e293b',
+                            light: '#eff6ff',
+                            accent: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #1e40af;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-700 antialiased bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="glass-nav shadow-sm fixed w-full z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex items-center gap-3">
+                        <div class="flex flex-col justify-center">
+                            <img src="edusimpLogoNoBack.png" alt="EDUSIMP Logo" class="h-10 w-auto object-contain">
+                        </div>
+                        <div class="border-l border-gray-200 pl-3 py-1">
+                            <span
+                                class="font-heading font-bold text-xl text-brand-dark tracking-tight leading-none block">EDUSIMP</span>
+                            <span
+                                class="text-brand-blue text-[10px] font-semibold tracking-widest uppercase block mt-0.5">PRIVATE
+                                LIMITED</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-brand-blue font-medium transition">Services</a>
+                    <a href="#contact"
+                        class="bg-brand-accent hover:bg-yellow-500 text-white px-6 py-2.5 rounded-full font-bold shadow-lg transition transform hover:-translate-y-0.5">
+                        Contact Now
+                    </a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
+                        class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#services"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-brand-blue hover:bg-gray-50">Services</a>
+                <a href="#contact"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-brand-accent font-bold">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative pt-24 pb-16 md:pt-40 md:pb-32 hero-pattern overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-heading font-bold text-white mb-6 leading-tight">
+                School Compliance, <br />
+                <span class="text-brand-accent">Simplified.</span>
+            </h1>
+            <p class="text-xl text-blue-100 mb-10 leading-relaxed max-w-2xl mx-auto">
+                Stop struggling with complex data entry. We handle your <strong>UDISE+</strong> and
+                <strong>e-Shikshakosh</strong> requirements with 100% accuracy.
+            </p>
+        </div>
+        <div class="absolute top-0 left-0 -ml-20 -mt-20 w-64 h-64 rounded-full bg-blue-500 opacity-20 blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 -mr-20 -mb-20 w-80 h-80 rounded-full bg-brand-accent opacity-20 blur-3xl">
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900">Our Expertise</h2>
+                <div class="w-20 h-1.5 bg-brand-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover:border-brand-blue transition group">
+                    <div
+                        class="w-16 h-16 bg-brand-blue text-white rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-lg">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">UDISE+ Solutions</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            School Profile & Facility Module</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            UDISE + Teacher Module</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            UDISE + Student Module</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Others</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover:border-brand-dark transition">
+                    <div
+                        class="w-16 h-16 bg-brand-dark text-white rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-lg">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">e-Shikshakosh</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Teacher Registration & Profile</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Academic Result Updates</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Student Enrollment</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Student Progression</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Student Attendance 75%</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Student Data Correction</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Update Class Section</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            FLN/LEP Photo Upload</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-green-500"></i>
+                            Others</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Contact Info Section -->
+    <section id="contact" class="py-20 bg-brand-light">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mb-4">Get in Touch</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Have questions? Reach out to us through any of the channels
+                below for expert assistance with your school data management.</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Phone Card -->
+                <div
+                    class="bg-white p-8 rounded-[2rem] shadow-xl border border-gray-100 transform transition hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-brand-blue text-white rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 shadow-lg">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h4 class="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-2">Call Us</h4>
+                    <a href="tel:+917903995401"
+                        class="text-xl font-bold text-gray-900 hover:text-brand-blue transition">+91 79039 95401</a>
+                </div>
+
+                <!-- Email Card -->
+                <div
+                    class="bg-white p-8 rounded-[2rem] shadow-xl border border-gray-100 transform transition hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-brand-accent text-white rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 shadow-lg">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h4 class="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-2">Email Us</h4>
+                    <a href="mailto:edusimpbnp@gmail.com"
+                        class="text-lg font-bold text-gray-900 hover:text-brand-blue transition break-all">edusimpbnp@gmail.com</a>
+                </div>
+
+                <!-- Address Card -->
+                <div
+                    class="bg-white p-8 rounded-[2rem] shadow-xl border border-gray-100 transform transition hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-brand-dark text-white rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 shadow-lg">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h4 class="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-2">Visit Us</h4>
+                    <p class="text-md font-bold text-gray-900 leading-tight">Edusimp Private Limited, Near Congress
+                        Office, Indira Chowk, Benipatti,<br>Madhubani,
+                        Bihar-847223</p>
+                </div>
+            </div>
+
+            <div class="mt-16">
+                <a href="https://wa.me/917903995401" target="_blank"
+                    class="inline-flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold shadow-lg transition transform hover:scale-105">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
